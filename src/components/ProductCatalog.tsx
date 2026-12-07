@@ -3,6 +3,18 @@ import { ArrowLeft, ArrowRight, FlaskConical, Package, Pill, Wrench } from 'luci
 import { ProductCategory, PRODUCTS, TradeProduct } from '../data/catalog';
 import { ResilientImage } from './ResilientImage';
 
+const fadeUpStyle = (delay: number): React.CSSProperties => ({
+  animation: `fadeUp 0.5s ease both`,
+  animationDelay: `${delay}ms`,
+});
+
+const styleTag = `
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+`;
+
 interface ProductCatalogProps {
   onBuyNow: (product: TradeProduct) => void;
 }
@@ -59,6 +71,7 @@ export function ProductCatalog({ onBuyNow }: ProductCatalogProps) {
       <div className="absolute inset-0 bg-slate-50/92" aria-hidden="true" />
 
       <div className="relative max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+        <style>{styleTag}</style>
 
         {/* Header */}
         <div className="mb-10">
@@ -81,16 +94,17 @@ export function ProductCatalog({ onBuyNow }: ProductCatalogProps) {
         {/* Category Cards — shown when no category selected */}
         {!selectedCategory && (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {CATEGORIES.map((cat) => {
+            {CATEGORIES.map((cat, i) => {
               const count = PRODUCTS.filter((p) => p.category === cat.id).length;
               return (
                 <button
                   key={cat.id}
                   type="button"
                   onClick={() => setSelectedCategory(cat.id)}
-                  className="group text-left bg-white border border-slate-200 rounded-xl p-6 hover:shadow-lg hover:-translate-y-1 transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-700"
+                  style={fadeUpStyle(i * 100)}
+                  className="group text-left bg-white border border-slate-200 rounded-xl p-6 hover:shadow-xl hover:-translate-y-2 hover:border-blue-200 transition-all duration-300 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-700"
                 >
-                  <div className={`w-12 h-12 rounded-xl ${cat.color} flex items-center justify-center text-white mb-4`}>
+                  <div className={`w-12 h-12 rounded-xl ${cat.color} flex items-center justify-center text-white mb-4 group-hover:scale-110 transition-transform duration-300`}>
                     {cat.icon}
                   </div>
                   <h3 className="text-base font-bold text-slate-900 group-hover:text-blue-700 transition-colors">
@@ -99,8 +113,9 @@ export function ProductCatalog({ onBuyNow }: ProductCatalogProps) {
                   <p className="mt-1.5 text-sm text-slate-500 leading-relaxed">
                     {cat.description}
                   </p>
-                  <p className="mt-4 text-xs font-semibold text-blue-700">
-                    {count} Products →
+                  <p className="mt-4 text-xs font-semibold text-blue-700 group-hover:gap-2 flex items-center gap-1 transition-all">
+                    {count} Products
+                    <span className="group-hover:translate-x-1 transition-transform duration-200 inline-block">→</span>
                   </p>
                 </button>
               );
