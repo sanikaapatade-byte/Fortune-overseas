@@ -294,7 +294,7 @@ export const PRODUCTS: TradeProduct[] = [
     fobPrice: 'On Request',
     packaging: '25 kg Bags',
     description: 'Pharmaceutical grade Ascorbic Acid (Vitamin C) for nutraceutical and food applications.',
-    image: '/src/assets/images/Vitamin%20and%20Pharma%20products/Ascorbic Acid.jpg',
+    image: '/src/assets/images/Vitamin%20and%20Pharma%20products/074db3d7-6d37-4828-b89c-10afe92d2021.jpg',
     imageAlt: 'Ascorbic Acid Vitamin C',
   },
   {
@@ -307,7 +307,7 @@ export const PRODUCTS: TradeProduct[] = [
     fobPrice: 'On Request',
     packaging: 'Sealed Drums',
     description: 'High-purity Vitamin B12 (Cyanocobalamin) for pharmaceutical and supplement manufacturing.',
-    image: '/src/assets/images/Vitamin%20and%20Pharma%20products/b12.jpg',
+    image: '/src/assets/images/Vitamin%20and%20Pharma%20products/vitaminb12.png',
     imageAlt: 'Vitamin B12',
   },
   {
@@ -320,7 +320,7 @@ export const PRODUCTS: TradeProduct[] = [
     fobPrice: 'On Request',
     packaging: 'Sealed Drums',
     description: 'Pharmaceutical grade Vitamin D2 for dietary supplements and fortified food products.',
-    image: '/src/assets/images/Vitamin%20and%20Pharma%20products/D2.jpg',
+    image: '/src/assets/images/Vitamin%20and%20Pharma%20products/vitamin-d2-new.jpg',
     imageAlt: 'Vitamin D2',
   },
   {
@@ -333,7 +333,7 @@ export const PRODUCTS: TradeProduct[] = [
     fobPrice: 'On Request',
     packaging: 'Sealed Drums',
     description: 'High-potency Vitamin D3 for nutraceutical, pharmaceutical and animal feed applications.',
-    image: '/src/assets/images/Vitamin%20and%20Pharma%20products/D3.jpg',
+    image: '/src/assets/images/Vitamin%20and%20Pharma%20products/bcb39681-4c3a-41e6-8b12-e0f64309bcbd.jpg',
     imageAlt: 'Vitamin D3',
   },
   {
@@ -346,7 +346,7 @@ export const PRODUCTS: TradeProduct[] = [
     fobPrice: 'On Request',
     packaging: 'Sealed Drums',
     description: 'Natural and synthetic Vitamin E for cosmetics, food fortification and pharma use.',
-    image: '/src/assets/images/Vitamin%20and%20Pharma%20products/E.jpg',
+    image: '/src/assets/images/Vitamin%20and%20Pharma%20products/07a47b18-df1d-4c30-8dbf-652cc38c253c.jpg',
     imageAlt: 'Vitamin E Tocopherol',
   },
   {
@@ -359,7 +359,7 @@ export const PRODUCTS: TradeProduct[] = [
     fobPrice: 'On Request',
     packaging: 'Sealed Drums',
     description: 'Pharmaceutical grade Vitamin A for supplements, cosmetics and animal nutrition.',
-    image: '/src/assets/images/Vitamin%20and%20Pharma%20products/vitamin a.jpg',
+    image: '/src/assets/images/Vitamin%20and%20Pharma%20products/3eb0ff74-1823-45ba-b070-d8f4d85499e7.jpg',
     imageAlt: 'Vitamin A Retinol',
   },
   {
@@ -372,7 +372,7 @@ export const PRODUCTS: TradeProduct[] = [
     fobPrice: 'On Request',
     packaging: 'Sealed Drums',
     description: 'Vitamin K (K1/K2) for pharmaceutical formulations and dietary supplement production.',
-    image: '/src/assets/images/Vitamin%20and%20Pharma%20products/Vitamin K.jpg',
+    image: '/src/assets/images/Vitamin%20and%20Pharma%20products/1dd6fe14-7a6e-4046-873c-ff5dcbae2229.jpg',
     imageAlt: 'Vitamin K',
   },
   // Food Additive
@@ -386,7 +386,7 @@ export const PRODUCTS: TradeProduct[] = [
     fobPrice: 'On Request',
     packaging: '25 kg Bags',
     description: 'Food and pharma grade Citric Acid Anhydrous for beverages, preservatives and supplements.',
-    image: 'https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&q=80',
+    image: '/src/assets/images/Food%20addictive%20products/Citric%20Acid%20Anhydrous.jpg',
     imageAlt: 'Citric Acid Anhydrous white crystalline powder',
   },
   {
@@ -399,7 +399,7 @@ export const PRODUCTS: TradeProduct[] = [
     fobPrice: 'On Request',
     packaging: '25 kg Bags',
     description: 'Citric Acid Monohydrate for food processing, pharmaceutical and industrial applications.',
-    image: '/src/assets/images/Food%20addictive%20products/citric-acid-monohydrate.jpg',
+    image: '/src/assets/images/Food%20addictive%20products/citric-acid-monohydrate-new.jpg',
     imageAlt: 'Citric Acid Monohydrate white crystalline powder',
   },
   {
@@ -425,7 +425,7 @@ export const PRODUCTS: TradeProduct[] = [
     fobPrice: 'On Request',
     packaging: '25 kg Bags',
     description: 'Food and industrial grade Xanthan Gum as thickener, stabilizer and emulsifier.',
-    image: '/src/assets/images/Food%20addictive%20products/xanthan-gum.jpg',
+    image: '/src/assets/images/Food%20addictive%20products/xanthan-gum-final.jpg',
     imageAlt: 'Xanthan Gum white powder',
   },
   // Industrial Grade
