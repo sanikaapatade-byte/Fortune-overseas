@@ -4,16 +4,13 @@ import { ProductCategory, PRODUCTS, TradeProduct } from '../data/catalog';
 import { ResilientImage } from './ResilientImage';
 
 const fadeUpStyle = (delay: number): React.CSSProperties => ({
-  animation: `fadeUp 0.5s ease both`,
+  animationName: 'fadeUp',
+  animationDuration: '0.5s',
+  animationFillMode: 'both',
   animationDelay: `${delay}ms`,
 });
 
-const styleTag = `
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(24px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
-`;
+const styleTag = '';
 
 interface ProductCatalogProps {
   onBuyNow: (product: TradeProduct) => void;
@@ -104,7 +101,7 @@ export function ProductCatalog({ onBuyNow }: ProductCatalogProps) {
                   style={fadeUpStyle(i * 100)}
                   className="group text-left bg-white border border-slate-200 rounded-xl p-6 hover:shadow-xl hover:-translate-y-2 hover:border-blue-200 transition-all duration-300 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-700"
                 >
-                  <div className={`w-12 h-12 rounded-xl ${cat.color} flex items-center justify-center text-white mb-4 group-hover:scale-110 transition-transform duration-300`}>
+                  <div className={`w-12 h-12 rounded-xl ${cat.color} flex items-center justify-center text-white mb-4 group-hover:scale-110 transition-transform duration-300 ring-2 ring-white/30 ring-offset-2 ring-offset-transparent animate-pulse`}>
                     {cat.icon}
                   </div>
                   <h3 className="text-base font-bold text-slate-900 group-hover:text-blue-700 transition-colors">

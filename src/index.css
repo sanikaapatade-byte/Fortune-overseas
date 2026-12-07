@@ -17,6 +17,24 @@
   }
 }
 
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes iconGlow {
+  0%, 100% { box-shadow: 0 0 6px 3px rgba(255,255,255,0.3); }
+  50%       { box-shadow: 0 0 22px 10px rgba(255,255,255,0.6), 0 0 40px 16px rgba(255,255,255,0.25); }
+}
+
+.animate-icon-glow {
+  animation: iconGlow 2s ease-in-out infinite;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.5s ease both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
