@@ -18,9 +18,9 @@ export interface TradeProduct {
 
 export const COMPANY_INFO = {
   brandName: 'Fortune Overseas',
-  tagline: 'Domestic & International Trade Partner',
+  tagline: 'Hardware & Chemical Trading — Domestic & Global Supply',
   addressLine1: 'Thatwade, Pimpri-Chinchwad',
-  addressLine2: 'Pune 411033, Maharashtra, India',
+  addressLine2: 'Pune 411033, Maharashtra, India',s
   fullAddress: 'Thatwade, Pimpri-Chinchwad, Pune 411033, Maharashtra, India',
   whatsappDisplay: '+91 7249591154',
   whatsappDigits: '917249591154',

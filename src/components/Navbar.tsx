@@ -34,10 +34,9 @@ export function Navbar({ activeTab, onNavigate }: NavbarProps) {
           }}
           className="flex items-center gap-2.5 font-display text-lg font-bold tracking-tight text-white whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 rounded"
         >
-          <img src="/src/assets/images/logo/fortuneoverseaslogo.jpg" alt="Fortune Overseas Logo" className="h-10 w-auto object-contain shrink-0" />
+          <img src="/src/assets/images/logo/fortunelogo.png" alt="Fortune Overseas Logo" className="h-10 w-auto object-contain shrink-0" />
           <span className="relative uppercase tracking-widest text-sm">
             {COMPANY_INFO.brandName}
-            <span className="absolute -top-1.5 -right-3 text-yellow-400 animate-pulse">✦</span>
           </span>
         </a>
 
