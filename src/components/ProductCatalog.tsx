@@ -210,12 +210,12 @@ export function ProductCatalog({ onBuyNow }: ProductCatalogProps) {
                   key={product.id}
                   className="group bg-white border border-slate-200 rounded-xl overflow-hidden flex flex-col transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-md"
                 >
-                  <div className="aspect-[4/3] w-full bg-slate-100 overflow-hidden border-b border-slate-100">
+                  <div className="aspect-[4/3] w-full bg-white overflow-hidden border-b border-slate-100 p-4 sm:p-5">
                     <ResilientImage
                       src={product.image}
                       alt={product.imageAlt}
                       fallbackLabel={product.name}
-                      className="w-full h-full object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+                      className="w-full h-full object-contain"
                     />
                   </div>
 

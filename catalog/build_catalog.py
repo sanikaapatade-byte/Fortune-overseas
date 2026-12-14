@@ -37,8 +37,31 @@ def prep_image(web_path, key, max_px=900, keep_alpha=False):
         out = IMG_DIR / f"{key}.jpg"; im.convert("RGB").save(out, quality=85)
     return out.as_uri()
 
+def product_image(web_path, key, max_px=900):
+    """Give every product photo the same look: trim the plain background around the
+    product, then centre it on a white canvas with an even margin so nothing touches
+    the edge of the card (no product looks cut off)."""
+    from PIL import ImageChops
+    p = IMAGE_OVERRIDES.get(key) or ROOT / urllib.parse.unquote(web_path).lstrip("/")
+    im = Image.open(p).convert("RGB")
+    w, h = im.size
+    corners = [im.getpixel(xy) for xy in [(0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1)]]
+    light_bg = all(min(c) > 225 for c in corners)
+    if light_bg:  # cut-out product on white: trim the empty border
+        diff = ImageChops.difference(im, Image.new("RGB", im.size, (255, 255, 255))).convert("L")
+        box = diff.point(lambda v: 255 if v > 22 else 0).getbbox()
+        if box:
+            im = im.crop(box)
+    pad = int(max(im.size) * (0.06 if light_bg else 0.03))
+    canvas = Image.new("RGB", (im.width + 2 * pad, im.height + 2 * pad), (255, 255, 255))
+    canvas.paste(im, (pad, pad))
+    canvas.thumbnail((max_px, max_px))
+    out = IMG_DIR / f"{key}.jpg"
+    canvas.save(out, quality=88)
+    return out.as_uri()
+
 for pr in products:
-    pr["img"] = prep_image(pr["image"], pr["id"])
+    pr["img"] = product_image(pr["image"], pr["id"])
 
 logo = prep_image("/src/assets/images/logo/fortunelogo.png", "logo", 700, keep_alpha=True)
 cover_bg = prep_image("/src/assets/images/aerial-view-cargo-ship-cargo-container-harbor.jpg", "cover", 1800)
