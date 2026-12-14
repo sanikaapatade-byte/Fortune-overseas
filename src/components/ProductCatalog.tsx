@@ -16,14 +16,24 @@ interface ProductCatalogProps {
   onBuyNow: (product: TradeProduct) => void;
 }
 
-const CATEGORIES: { id: Exclude<ProductCategory, 'All'>; label: string; description: string; icon: React.ReactNode; color: string }[] = [
+const MAIN_CATEGORIES = [
   {
-    id: 'Security & Surveillance',
+    id: 'Security & Surveillance' as Exclude<ProductCategory, 'All'>,
     label: 'Security & Surveillance',
     description: 'Security cameras, access control, network equipment and mounting accessories.',
     icon: <Wrench className="w-7 h-7" />,
     color: 'bg-blue-600',
   },
+  {
+    id: 'Chemical' as const,
+    label: 'Chemical',
+    description: 'Vitamin & Pharma, Food Additive and Industrial Grade chemical products.',
+    icon: <FlaskConical className="w-7 h-7" />,
+    color: 'bg-teal-600',
+  },
+];
+
+const CHEMICAL_SUB_CATEGORIES: { id: Exclude<ProductCategory, 'All'>; label: string; description: string; icon: React.ReactNode; color: string }[] = [
   {
     id: 'Vitamin & Pharma',
     label: 'Vitamin & Pharma',
@@ -48,11 +58,35 @@ const CATEGORIES: { id: Exclude<ProductCategory, 'All'>; label: string; descript
 ];
 
 export function ProductCatalog({ onBuyNow }: ProductCatalogProps) {
+  const [view, setView] = useState<'main' | 'chemical' | 'products'>('main');
   const [selectedCategory, setSelectedCategory] = useState<Exclude<ProductCategory, 'All'> | null>(null);
 
   const visibleProducts = selectedCategory
     ? PRODUCTS.filter((p) => p.category === selectedCategory)
     : [];
+
+  const handleMainClick = (id: string) => {
+    if (id === 'Chemical') {
+      setView('chemical');
+    } else {
+      setSelectedCategory(id as Exclude<ProductCategory, 'All'>);
+      setView('products');
+    }
+  };
+
+  const handleSubClick = (id: Exclude<ProductCategory, 'All'>) => {
+    setSelectedCategory(id);
+    setView('products');
+  };
+
+  const handleBack = () => {
+    if (view === 'products' && CHEMICAL_SUB_CATEGORIES.some(c => c.id === selectedCategory)) {
+      setView('chemical');
+    } else {
+      setView('main');
+    }
+    setSelectedCategory(null);
+  };
 
   return (
     <section
@@ -79,24 +113,63 @@ export function ProductCatalog({ onBuyNow }: ProductCatalogProps) {
             id="products-heading"
             className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 [text-wrap:balance]"
           >
-            {selectedCategory ? selectedCategory : 'Browse by Category'}
+            {view === 'main' ? 'Browse by Category' : view === 'chemical' ? 'Chemical' : selectedCategory}
           </h2>
           <p className="mt-3 text-base text-slate-600 leading-relaxed">
-            {selectedCategory
+            {view === 'products'
               ? `Showing all ${visibleProducts.length} products in ${selectedCategory}`
+              : view === 'chemical'
+              ? 'Select a chemical sub-category to explore products.'
               : 'Select a category below to explore our products.'}
           </p>
         </div>
 
-        {/* Category Cards — shown when no category selected */}
-        {!selectedCategory && (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {CATEGORIES.map((cat, i) => {
-              return (
+        {/* Main Category Cards */}
+        {view === 'main' && (
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            {MAIN_CATEGORIES.map((cat, i) => (
+              <button
+                key={cat.id}
+                type="button"
+                onClick={() => handleMainClick(cat.id)}
+                style={fadeUpStyle(i * 100)}
+                className="group text-left bg-white border border-slate-200 rounded-xl p-6 hover:shadow-xl hover:-translate-y-2 hover:border-blue-200 transition-all duration-300 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-700"
+              >
+                <div className={`w-12 h-12 rounded-xl ${cat.color} flex items-center justify-center text-white mb-4 group-hover:scale-110 transition-transform duration-300 ring-2 ring-white/30 ring-offset-2 ring-offset-transparent animate-pulse`}>
+                  {cat.icon}
+                </div>
+                <h3 className="text-base font-bold text-slate-900 group-hover:text-blue-700 transition-colors">
+                  {cat.label}
+                </h3>
+                <p className="mt-1.5 text-sm text-slate-500 leading-relaxed">
+                  {cat.description}
+                </p>
+                <p className="mt-4 text-xs font-semibold text-blue-700 flex items-center gap-1">
+                  View Products
+                  <span className="group-hover:translate-x-1 transition-transform duration-200 inline-block">→</span>
+                </p>
+              </button>
+            ))}
+          </div>
+        )}
+
+        {/* Chemical Sub-Category Cards */}
+        {view === 'chemical' && (
+          <>
+            <button
+              type="button"
+              onClick={handleBack}
+              className="mb-8 inline-flex items-center gap-2 text-sm font-semibold text-slate-700 hover:text-blue-700 transition-colors cursor-pointer"
+            >
+              <ArrowLeft className="w-4 h-4" />
+              Back to Categories
+            </button>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+              {CHEMICAL_SUB_CATEGORIES.map((cat, i) => (
                 <button
                   key={cat.id}
                   type="button"
-                  onClick={() => setSelectedCategory(cat.id)}
+                  onClick={() => handleSubClick(cat.id)}
                   style={fadeUpStyle(i * 100)}
                   className="group text-left bg-white border border-slate-200 rounded-xl p-6 hover:shadow-xl hover:-translate-y-2 hover:border-blue-200 transition-all duration-300 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-700"
                 >
@@ -109,22 +182,22 @@ export function ProductCatalog({ onBuyNow }: ProductCatalogProps) {
                   <p className="mt-1.5 text-sm text-slate-500 leading-relaxed">
                     {cat.description}
                   </p>
-                  <p className="mt-4 text-xs font-semibold text-blue-700 group-hover:gap-2 flex items-center gap-1 transition-all">
+                  <p className="mt-4 text-xs font-semibold text-blue-700 flex items-center gap-1">
                     View Products
                     <span className="group-hover:translate-x-1 transition-transform duration-200 inline-block">→</span>
                   </p>
                 </button>
-              );
-            })}
-          </div>
+              ))}
+            </div>
+          </>
         )}
 
-        {/* Product Grid — shown when category selected */}
-        {selectedCategory && (
+        {/* Product Grid */}
+        {view === 'products' && (
           <>
             <button
               type="button"
-              onClick={() => setSelectedCategory(null)}
+              onClick={handleBack}
               className="mb-8 inline-flex items-center gap-2 text-sm font-semibold text-slate-700 hover:text-blue-700 transition-colors cursor-pointer"
             >
               <ArrowLeft className="w-4 h-4" />

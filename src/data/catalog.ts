@@ -59,7 +59,7 @@ export const CAPABILITY_PILLARS = [
   {
     number: '01.',
     title: 'Domestic Trading & Supply',
-    detail: 'We supply Security Hardware, Food Grade, Industrial Grade And Pharmaceutical Grade Chemicals to dealers across India.',
+    detail: 'We supply Security & Surveillance, Food Grade, Industrial Grade And Pharmaceutical Grade Chemicals to dealers across India.',
   },
   {
     number: '02.',
@@ -472,8 +472,8 @@ export const PRODUCTS: TradeProduct[] = [
 
 export function buildWhatsAppUrl(product?: TradeProduct | null, customNote?: string): string {
   const baseMessage = product
-    ? `Hello Fortune Overseas (Thatwade, Pimpri-Chinchwad, Pune 411033), I would like to buy / request an export quote for: ${product.name} (${product.hsCode}, MOQ: ${product.moq}).`
-    : `Hello Fortune Overseas (Thatwade, Pimpri-Chinchwad, Pune 411033), I would like to discuss an import/export trade inquiry.`;
+    ? `Hello Fortune Overseas, I would like to buy/request an import for: ${product.name}.`
+    : `Hello Fortune Overseas, I would like to buy/request an import for:`;
 
   const fullMessage = customNote ? `${baseMessage}\n\nDetails: ${customNote}` : baseMessage;
   return `https://wa.me/${COMPANY_INFO.whatsappDigits}?text=${encodeURIComponent(fullMessage)}`;

@@ -89,14 +89,15 @@ export default function App() {
 
                 <h1
                   id="hero-heading"
-                  className="font-display font-extrabold tracking-tight text-slate-900 leading-[1.08] [text-wrap:balance]"
-                  style={{ fontSize: 'clamp(2.25rem, 4vw, 3.5rem)' }}
+                  className="font-display font-extrabold tracking-tight text-slate-900 leading-tight"
+                  style={{ fontSize: 'clamp(1.5rem, 4vw, 3.5rem)' }}
                 >
-                  Security Surveillance & Chemical Trading — Domestic and Global Supply
+                  <span className="block whitespace-nowrap">Security Surveillance & Chemical Trading</span>
+                  <span className="block whitespace-nowrap">Domestic & Global Supply</span>
                 </h1>
 
                 <p className="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-[54ch]">
-                  Fortune Overseas supplies security hardware, Food grade, Industrial grade and Pharmaceutical grade Chemicals across India and to international buyers — backed by reliable sourcing, documentation and logistics.
+                  Fortune Overseas supplies Security and Surveillance, Food grade, Industrial grade and Pharmaceutical grade Chemicals across India and to international buyers — backed by reliable sourcing, documentation and logistics.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-4">
