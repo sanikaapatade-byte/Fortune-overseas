@@ -1,0 +1,238 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>Fortune Overseas - Product Catalogue 2026</title><style>@page { size: A4; margin: 0; }
+:root { --navy:#0a2463; --blue:#1e56c8; --gold:#e8a913; --ink:#1b2333; --mute:#5b6577; --line:#e3e8f1; --bg:#f5f7fb; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Segoe UI", Arial, sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; background: #fff; }
+.page:last-child { page-break-after: auto; }
+b { font-weight: 700; }
+
+/* Cover */
+.cover, .back { background-size: cover; background-position: center; color: #fff; }
+.cv-shade { position: absolute; inset: 0; background: linear-gradient(170deg, rgba(6,22,64,.92) 0%, rgba(10,36,99,.72) 45%, rgba(6,22,64,.95) 100%); }
+.cv-top { position: absolute; top: 18mm; left: 18mm; right: 18mm; display: flex; align-items: center; gap: 5mm; }
+.cv-logo { width: 34mm; background: #fff; border-radius: 4mm; padding: 2mm 3mm; }
+.cv-brand { font-size: 22pt; letter-spacing: 3px; font-weight: 300; }
+.cv-brand b { color: var(--gold); font-weight: 800; }
+.cv-sub { font-size: 9.5pt; opacity: .8; letter-spacing: 1px; margin-top: 1mm; }
+.cv-mid { position: absolute; left: 18mm; right: 22mm; top: 100mm; }
+.kick { display: inline-block; font-size: 9pt; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); border-left: 3px solid var(--gold); padding-left: 3mm; margin-bottom: 5mm; }
+.kick.dark { color: var(--blue); border-color: var(--gold); }
+.cover h1 { font-size: 38pt; line-height: 1.08; font-weight: 800; margin-bottom: 7mm; }
+.cv-mid p { font-size: 12pt; line-height: 1.55; max-width: 140mm; opacity: .9; }
+.cv-cats { position: absolute; left: 18mm; right: 18mm; bottom: 20mm; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; }
+.cv-cats div { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.25); border-top: 3px solid var(--gold); border-radius: 2mm; padding: 4mm; font-size: 10pt; font-weight: 600; }
+.cv-cats span { display: block; color: var(--gold); font-size: 16pt; font-weight: 800; margin-bottom: 1mm; }
+
+/* Shared header / footer */
+.head { height: 20mm; background: var(--navy); color: #fff; display: flex; align-items: center; padding: 0 12mm; gap: 3mm; border-bottom: 2.5px solid var(--gold); }
+.hlogo { height: 13mm; background: #fff; border-radius: 2mm; padding: .8mm 1.5mm; }
+.hbrand { font-size: 12pt; letter-spacing: 2px; font-weight: 300; }
+.hbrand b { color: var(--gold); font-weight: 800; }
+.hcat { margin-left: auto; font-size: 10pt; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; display: flex; align-items: center; gap: 2.5mm; }
+.hcat span { color: var(--gold); font-size: 15pt; font-weight: 800; }
+.foot { position: absolute; bottom: 0; left: 0; right: 0; height: 11mm; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; padding: 0 12mm; font-size: 7.5pt; color: var(--mute); }
+.foot .pn { background: var(--navy); color: #fff; font-weight: 700; padding: 1mm 2.5mm; border-radius: 1mm; }
+
+/* About */
+.about .ab-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 8mm; padding: 10mm 12mm 0; align-items: center; }
+.about h2 { font-size: 19pt; line-height: 1.2; color: var(--navy); margin-bottom: 4mm; }
+.lead { font-size: 10pt; line-height: 1.6; color: var(--mute); }
+.ab-img { width: 100%; height: 58mm; object-fit: cover; border-radius: 3mm; border-bottom: 3px solid var(--gold); }
+.metrics { margin: 8mm 12mm 0; display: grid; grid-template-columns: repeat(4,1fr); background: var(--navy); border-radius: 3mm; color: #cdd7ee; font-size: 8pt; }
+.metrics div { padding: 4.5mm; border-right: 1px solid rgba(255,255,255,.15); }
+.metrics div:last-child { border: 0; }
+.metrics b { display: block; color: var(--gold); font-size: 15pt; font-weight: 800; margin-bottom: .5mm; }
+.pillars { margin: 7mm 12mm 0; display: grid; grid-template-columns: repeat(3,1fr); gap: 4mm; }
+.pillars div { background: var(--bg); border-radius: 2.5mm; padding: 4.5mm; border-top: 3px solid var(--blue); }
+.pillars span { color: var(--gold); font-weight: 800; font-size: 13pt; }
+.pillars h4 { font-size: 10pt; color: var(--navy); margin: 1mm 0 1.5mm; }
+.pillars p { font-size: 8.2pt; line-height: 1.5; color: var(--mute); }
+.toc-h { margin: 8mm 12mm 3mm; font-size: 12pt; color: var(--navy); text-transform: uppercase; letter-spacing: 2px; }
+.toc { margin: 0 12mm; }
+.toc-row { display: grid; grid-template-columns: 13mm 1fr auto; align-items: center; gap: 3mm; padding: 3.2mm 0; border-bottom: 1px solid var(--line); }
+.tn { font-size: 18pt; font-weight: 800; color: var(--gold); }
+.toc-row b { display: block; font-size: 11pt; color: var(--navy); }
+.toc-row small { font-size: 8pt; color: var(--mute); }
+.tc { font-size: 8.5pt; font-weight: 600; color: var(--blue); }
+
+/* Product pages */
+.intro { margin: 6mm 12mm 0; padding: 3.5mm 5mm; background: var(--bg); border-left: 4px solid var(--gold); border-radius: 0 2mm 2mm 0; }
+.intro h2 { font-size: 15pt; color: var(--navy); }
+.intro p { font-size: 8.8pt; color: var(--mute); margin-top: .5mm; }
+.grid { position: absolute; left: 12mm; right: 12mm; top: 26mm; bottom: 16mm; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, minmax(0, 1fr)); gap: 5mm; }
+.grid.short { top: 47mm; }
+.card { min-height: 0; border: 1px solid var(--line); border-radius: 3mm; overflow: hidden; display: flex; flex-direction: column; background: #fff; box-shadow: 0 1mm 3mm rgba(10,36,99,.06); }
+.ph { flex: 1 1 auto; min-height: 0; background: #fff; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid var(--gold); position: relative; }
+.ph img { position: absolute; inset: 2.5mm; width: calc(100% - 5mm); height: calc(100% - 5mm); object-fit: contain; }
+.cb { flex: 0 0 auto; padding: 2.8mm 3.5mm 3mm; }
+.cb h3 { font-size: 9.6pt; color: var(--navy); line-height: 1.25; margin-bottom: 1.2mm; }
+.cb p { font-size: 7.4pt; line-height: 1.42; color: var(--mute); height: 4.2em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; height: auto; }
+.specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5mm; margin-top: 2mm; }
+.specs div { background: var(--bg); border-radius: 1.2mm; padding: 1.2mm 1.8mm; font-size: 7.4pt; font-weight: 600; color: var(--ink); }
+.specs i { display: block; font-style: normal; font-size: 6pt; font-weight: 600; text-transform: uppercase; letter-spacing: .6px; color: var(--blue); }
+
+/* Back cover */
+.bk-in { position: absolute; left: 18mm; right: 18mm; top: 30mm; }
+.bk-logo { width: 48mm; background: #fff; border-radius: 4mm; padding: 2mm 3mm; margin-bottom: 5mm; }
+.back .cv-brand { margin-bottom: 18mm; font-size: 24pt; }
+.back h2 { font-size: 26pt; line-height: 1.15; margin-bottom: 4mm; }
+.bk-lead { font-size: 11pt; line-height: 1.55; opacity: .88; max-width: 150mm; margin-bottom: 10mm; }
+.ct { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.ct > * { display: block; color: #fff; text-decoration: none; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.25); border-left: 3px solid var(--gold); border-radius: 2mm; padding: 4mm 5mm; }
+.ct > *:first-child { background: #1f9d55; border-color: #1f9d55; border-left-color: var(--gold); }
+.ct i { display: block; font-style: normal; font-size: 7.5pt; text-transform: uppercase; letter-spacing: 1.5px; opacity: .8; margin-bottom: 1mm; }
+.ct b { font-size: 11.5pt; }
+.ct > *:nth-child(3) { grid-column: span 2; }
+.bk-foot { position: absolute; bottom: 12mm; left: 18mm; right: 18mm; font-size: 7.5pt; opacity: .7; border-top: 1px solid rgba(255,255,255,.25); padding-top: 3mm; }
+</style></head><body><section class="page cover" style="background-image:url('file:///D:/Fortune-overseas/catalog/catalog_build/img/cover.jpg')">
+  <div class="cv-shade"></div>
+  <div class="cv-top"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/logo.png" class="cv-logo"><div><div class="cv-brand">FORTUNE <b>OVERSEAS</b></div>
+    <div class="cv-sub">Domestic &amp; International Trade &middot; Pune, India</div></div></div>
+  <div class="cv-mid"><div class="kick">Product Catalogue 2026</div>
+    <h1>Security Surveillance<br>&amp; Chemical Trading</h1>
+    <p>Domestic and global supply of security hardware, vitamins, food additives and industrial chemicals, backed by reliable sourcing, documentation and logistics.</p></div>
+  <div class="cv-cats"><div><span>01</span>Security &amp; Surveillance</div><div><span>02</span>Vitamin &amp; Pharma</div><div><span>03</span>Food Additive</div><div><span>04</span>Industrial Grade</div></div>
+</section><section class="page about">
+  <div class="head"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/logo.png" class="hlogo"><div class="hbrand">FORTUNE <b>OVERSEAS</b></div>
+      <div class="hcat"><span></span>About Us</div></div>
+  <div class="ab-grid">
+    <div><div class="kick dark">Who we are</div><h2>A Pune-based trading company for security hardware and chemicals</h2>
+      <p class="lead">Operating from Pune, Maharashtra, Fortune Overseas serves both domestic and international markets. We supply security and surveillance products and food, industrial and pharmaceutical grade chemicals to dealers across India, and manage import and export operations for global buyers.</p></div>
+    <img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/about.jpg" class="ab-img">
+  </div>
+  <div class="metrics"><div><b>30+</b>Products in catalogue</div><div><b>4</b>Product categories</div><div><b>PAN India</b>Domestic supply</div><div><b>Global</b>Import &amp; export reach</div></div>
+  <div class="pillars">
+    <div><span>01</span><h4>Domestic Trading &amp; Supply</h4><p>Security &amp; surveillance, food, industrial and pharmaceutical grade chemicals supplied to dealers across India.</p></div>
+    <div><span>02</span><h4>Import &amp; Export Operations</h4><p>End-to-end handling of documentation, customs clearance and logistics via Nhava Sheva (JNPT) and Mumbai Air Cargo.</p></div>
+    <div><span>03</span><h4>Quality Assured Sourcing</h4><p>Hardware and pharma products sourced from certified manufacturers, compliant with international quality and safety standards.</p></div>
+  </div>
+  <h3 class="toc-h">Contents</h3><div class="toc"><div class="toc-row"><span class="tn">01</span><div><b>Security &amp; Surveillance</b><small>Access control, CCTV and networking hardware for commercial, residential and industrial installations.</small></div><span class="tc">17 products &middot; p.03</span></div><div class="toc-row"><span class="tn">02</span><div><b>Vitamin &amp; Pharma</b><small>Pharmaceutical-grade vitamins for nutraceutical, supplement, cosmetic and animal-nutrition manufacturers.</small></div><span class="tc">7 products &middot; p.06</span></div><div class="toc-row"><span class="tn">03</span><div><b>Food Additive</b><small>Food-grade acidulants, flavour enhancers and stabilisers for food processing and beverage industries.</small></div><span class="tc">4 products &middot; p.08</span></div><div class="toc-row"><span class="tn">04</span><div><b>Industrial Grade</b><small>Industrial-grade polymers and chemicals for construction, resins, agriculture and manufacturing.</small></div><span class="tc">3 products &middot; p.09</span></div></div>
+  <div class="foot"><span>Fortune Overseas &middot; Product Catalogue 2026</span>
+      <span>info@fortuneoverseas.co.in &middot; WhatsApp +91 72495 91154</span><span class="pn">02</span></div>
+</section><section class="page prod"><div class="head"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/logo.png" class="hlogo"><div class="hbrand">FORTUNE <b>OVERSEAS</b></div>
+      <div class="hcat"><span>01</span>Security &amp; Surveillance</div></div><div class="intro"><h2>Security &amp; Surveillance</h2><p>Access control, CCTV and networking hardware for commercial, residential and industrial installations.</p></div>
+          <div class="grid short"><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/em-locks.jpg"></div>
+      <div class="cb"><h3>Electromagnetic Lock EM Lock 600 lbs</h3><p>600 lbs electromagnetic door lock with fail-safe operation for access control in offices, commercial buildings, residential premises and security installations. Holding force approximately 272 kgf.</p>
+      <div class="specs"><div><i>HS Code</i>8301.40</div><div><i>MOQ</i>100 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/lz-bracket.jpg"></div>
+      <div class="cb"><h3>LZ Bracket for 600 lbs Electromagnetic Lock</h3><p>L and Z bracket combination for mounting 600 lbs electromagnetic locks on inward-opening doors. Aluminium alloy construction with anodized finish for secure and stable lock alignment.</p>
+      <div class="specs"><div><i>HS Code</i>8302.41</div><div><i>MOQ</i>500 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/u-bracket.jpg"></div>
+      <div class="cb"><h3>U Bracket for Electromagnetic Lock (EM Lock)</h3><p>U-shaped mounting bracket for installing electromagnetic locks on compatible frameless glass doors. Provides secure lock mounting without direct glass drilling for office and commercial access control.</p>
+      <div class="specs"><div><i>HS Code</i>8302.41</div><div><i>MOQ</i>500 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/electric-strike-lock.jpg"></div>
+      <div class="cb"><h3>Electric Strike Lock</h3><p>Electric strike lock for electronically controlled door access. Releases the door latch on receiving a signal from access control systems, card readers, keypads or remote door release switches.</p>
+      <div class="specs"><div><i>HS Code</i>8301.40</div><div><i>MOQ</i>100 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/exit-push-button.jpg"></div>
+      <div class="cb"><h3>Exit Switch - Push to Exit Door Release Button</h3><p>Push-button exit switch for convenient door release in access control systems. Compatible with electromagnetic locks and electric strike locks for offices, commercial buildings and residential complexes.</p>
+      <div class="specs"><div><i>HS Code</i>8536.50</div><div><i>MOQ</i>200 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/exit-key-switch.jpg"></div>
+      <div class="cb"><h3>Electrical Exit Key Switch</h3><p>Key-operated switch for authorized manual control of electromagnetic locks and electronic door locking systems. Available in momentary and maintained configurations for commercial and industrial security.</p>
+      <div class="specs"><div><i>HS Code</i>8536.50</div><div><i>MOQ</i>200 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div></div><div class="foot"><span>Fortune Overseas &middot; Product Catalogue 2026</span>
+      <span>info@fortuneoverseas.co.in &middot; WhatsApp +91 72495 91154</span><span class="pn">03</span></div></section><section class="page prod"><div class="head"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/logo.png" class="hlogo"><div class="hbrand">FORTUNE <b>OVERSEAS</b></div>
+      <div class="hcat"><span>01</span>Security &amp; Surveillance</div></div>
+          <div class="grid "><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/back-box.jpg"></div>
+      <div class="cb"><h3>Back Box / Gang Box</h3><p>Secure mounting enclosure for exit switches providing proper housing for electrical connections, organized wiring and professional installation in access control and door security systems.</p>
+      <div class="specs"><div><i>HS Code</i>8538.90</div><div><i>MOQ</i>500 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/wireless-switch.jpg"></div>
+      <div class="cb"><h3>Universal Wireless Remote-Control Switch</h3><p>Universal wireless remote control switch for convenient remote ON/OFF operation of compatible lighting systems, electrical appliances and automation equipment without conventional switch wiring.</p>
+      <div class="specs"><div><i>HS Code</i>8536.50</div><div><i>MOQ</i>200 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/hdmi.jpg"></div>
+      <div class="cb"><h3>HDMI Extender</h3><p>Extends HDMI audio and video signals over longer distances via CAT5e/CAT6 cables. Suitable for LED TVs, projectors, CCTV DVR/NVR monitoring, conference rooms and digital signage installations.</p>
+      <div class="specs"><div><i>HS Code</i>8544.42</div><div><i>MOQ</i>1000 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/usb-extender.jpg"></div>
+      <div class="cb"><h3>USB Extender</h3><p>Extends USB connectivity over longer distances via CAT5e/CAT6 cables. Suitable for computers, printers, keyboards, CCTV systems and professional IT installations.</p>
+      <div class="specs"><div><i>HS Code</i>8544.42</div><div><i>MOQ</i>200 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/camera-accessories.jpg"></div>
+      <div class="cb"><h3>CCTV Camera Accessories</h3><p>Wide range of CCTV camera accessories including mounting brackets, junction boxes, BNC connectors, power supplies, cables and networking accessories for surveillance system installations.</p>
+      <div class="specs"><div><i>HS Code</i>8525.80</div><div><i>MOQ</i>200 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/camera-mounting-box.jpg"></div>
+      <div class="cb"><h3>Camera Mounting Box</h3><p>Mounting boxes for outdoor and indoor CCTV camera installations providing secure and stable positioning for surveillance cameras in commercial and residential security systems.</p>
+      <div class="specs"><div><i>HS Code</i>8302.41</div><div><i>MOQ</i>200 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div></div><div class="foot"><span>Fortune Overseas &middot; Product Catalogue 2026</span>
+      <span>info@fortuneoverseas.co.in &middot; WhatsApp +91 72495 91154</span><span class="pn">04</span></div></section><section class="page prod"><div class="head"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/logo.png" class="hlogo"><div class="hbrand">FORTUNE <b>OVERSEAS</b></div>
+      <div class="hcat"><span>01</span>Security &amp; Surveillance</div></div>
+          <div class="grid "><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/network-rack.jpg"></div>
+      <div class="cb"><h3>Network Rack</h3><p>Network rack cabinet for organizing and mounting network switches, routers, patch panels and servers. Available in wall-mounted and floor-standing designs for offices, server rooms and data centers.</p>
+      <div class="specs"><div><i>HS Code</i>8473.30</div><div><i>MOQ</i>50 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/power-adapter.jpg"></div>
+      <div class="cb"><h3>All Types of Power Supply Adapters</h3><p>AC to DC power adapters available in different voltage and current ratings for CCTV cameras, networking equipment, LED lighting, access control systems and other compatible electronic devices.</p>
+      <div class="specs"><div><i>HS Code</i>8504.40</div><div><i>MOQ</i>500 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/poe-extenders.jpg"></div>
+      <div class="cb"><h3>POE Extenders</h3><p>Power over Ethernet extenders to extend network connectivity and power supply over longer distances for IP cameras, access points and other PoE-compatible devices.</p>
+      <div class="specs"><div><i>HS Code</i>8517.62</div><div><i>MOQ</i>200 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/rj45.jpg"></div>
+      <div class="cb"><h3>RJ45 Connectors</h3><p>Gold-plated RJ45 connectors for reliable Cat5e/Cat6 network terminations in structured cabling, CCTV and IT infrastructure installations.</p>
+      <div class="specs"><div><i>HS Code</i>8536.90</div><div><i>MOQ</i>5000 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/camera-mounting-accessories.jpg"></div>
+      <div class="cb"><h3>Camera Mounting Accessories</h3><p>Essential CCTV accessories including mounting brackets, junction boxes, BNC connectors, DC power connectors, video baluns and cable management components for surveillance system installations.</p>
+      <div class="specs"><div><i>HS Code</i>8302.41</div><div><i>MOQ</i>200 Units</div>
+      <div><i>Packing</i>Export Cartons</div></div></div></div></div><div class="foot"><span>Fortune Overseas &middot; Product Catalogue 2026</span>
+      <span>info@fortuneoverseas.co.in &middot; WhatsApp +91 72495 91154</span><span class="pn">05</span></div></section><section class="page prod"><div class="head"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/logo.png" class="hlogo"><div class="hbrand">FORTUNE <b>OVERSEAS</b></div>
+      <div class="hcat"><span>02</span>Vitamin &amp; Pharma</div></div><div class="intro"><h2>Vitamin &amp; Pharma</h2><p>Pharmaceutical-grade vitamins for nutraceutical, supplement, cosmetic and animal-nutrition manufacturers.</p></div>
+          <div class="grid short"><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/ascorbic-acid.jpg"></div>
+      <div class="cb"><h3>Ascorbic Acid (Vitamin C)</h3><p>Pharmaceutical grade Ascorbic Acid (Vitamin C) for nutraceutical and food applications.</p>
+      <div class="specs"><div><i>HS Code</i>2936.27</div><div><i>MOQ</i>25 kg</div>
+      <div><i>Packing</i>25 kg Bags</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/vitamin-b12.jpg"></div>
+      <div class="cb"><h3>Vitamin B12</h3><p>High-purity Vitamin B12 (Cyanocobalamin) for pharmaceutical and supplement manufacturing.</p>
+      <div class="specs"><div><i>HS Code</i>2936.26</div><div><i>MOQ</i>1 kg</div>
+      <div><i>Packing</i>Sealed Drums</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/vitamin-d2.jpg"></div>
+      <div class="cb"><h3>Vitamin D2 (Ergocalciferol)</h3><p>Pharmaceutical grade Vitamin D2 for dietary supplements and fortified food products.</p>
+      <div class="specs"><div><i>HS Code</i>2936.21</div><div><i>MOQ</i>1 kg</div>
+      <div><i>Packing</i>Sealed Drums</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/vitamin-d3.jpg"></div>
+      <div class="cb"><h3>Vitamin D3 (Cholecalciferol)</h3><p>High-potency Vitamin D3 for nutraceutical, pharmaceutical and animal feed applications.</p>
+      <div class="specs"><div><i>HS Code</i>2936.21</div><div><i>MOQ</i>1 kg</div>
+      <div><i>Packing</i>Sealed Drums</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/vitamin-e.jpg"></div>
+      <div class="cb"><h3>Vitamin E (Tocopherol)</h3><p>Natural and synthetic Vitamin E for cosmetics, food fortification and pharma use.</p>
+      <div class="specs"><div><i>HS Code</i>2936.28</div><div><i>MOQ</i>25 kg</div>
+      <div><i>Packing</i>Sealed Drums</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/vitamin-a.jpg"></div>
+      <div class="cb"><h3>Vitamin A (Retinol)</h3><p>Pharmaceutical grade Vitamin A for supplements, cosmetics and animal nutrition.</p>
+      <div class="specs"><div><i>HS Code</i>2936.10</div><div><i>MOQ</i>1 kg</div>
+      <div><i>Packing</i>Sealed Drums</div></div></div></div></div><div class="foot"><span>Fortune Overseas &middot; Product Catalogue 2026</span>
+      <span>info@fortuneoverseas.co.in &middot; WhatsApp +91 72495 91154</span><span class="pn">06</span></div></section><section class="page prod"><div class="head"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/logo.png" class="hlogo"><div class="hbrand">FORTUNE <b>OVERSEAS</b></div>
+      <div class="hcat"><span>02</span>Vitamin &amp; Pharma</div></div>
+          <div class="grid "><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/vitamin-k.jpg"></div>
+      <div class="cb"><h3>Vitamin K</h3><p>Vitamin K (K1/K2) for pharmaceutical formulations and dietary supplement production.</p>
+      <div class="specs"><div><i>HS Code</i>2936.29</div><div><i>MOQ</i>1 kg</div>
+      <div><i>Packing</i>Sealed Drums</div></div></div></div></div><div class="foot"><span>Fortune Overseas &middot; Product Catalogue 2026</span>
+      <span>info@fortuneoverseas.co.in &middot; WhatsApp +91 72495 91154</span><span class="pn">07</span></div></section><section class="page prod"><div class="head"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/logo.png" class="hlogo"><div class="hbrand">FORTUNE <b>OVERSEAS</b></div>
+      <div class="hcat"><span>03</span>Food Additive</div></div><div class="intro"><h2>Food Additive</h2><p>Food-grade acidulants, flavour enhancers and stabilisers for food processing and beverage industries.</p></div>
+          <div class="grid short"><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/citric-acid-anhydrous.jpg"></div>
+      <div class="cb"><h3>Citric Acid Anhydrous</h3><p>Food and pharma grade Citric Acid Anhydrous for beverages, preservatives and supplements.</p>
+      <div class="specs"><div><i>HS Code</i>2918.14</div><div><i>MOQ</i>25 kg</div>
+      <div><i>Packing</i>25 kg Bags</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/citric-acid-monohydrate.jpg"></div>
+      <div class="cb"><h3>Citric Acid Monohydrate</h3><p>Citric Acid Monohydrate for food processing, pharmaceutical and industrial applications.</p>
+      <div class="specs"><div><i>HS Code</i>2918.14</div><div><i>MOQ</i>25 kg</div>
+      <div><i>Packing</i>25 kg Bags</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/msg.jpg"></div>
+      <div class="cb"><h3>MSG (Monosodium Glutamate)</h3><p>Food grade MSG flavor enhancer for food processing and seasoning industries.</p>
+      <div class="specs"><div><i>HS Code</i>2922.42</div><div><i>MOQ</i>25 kg</div>
+      <div><i>Packing</i>25 kg Bags</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/xanthan-gum.jpg"></div>
+      <div class="cb"><h3>Xanthan Gum</h3><p>Food and industrial grade Xanthan Gum as thickener, stabilizer and emulsifier.</p>
+      <div class="specs"><div><i>HS Code</i>3913.90</div><div><i>MOQ</i>25 kg</div>
+      <div><i>Packing</i>25 kg Bags</div></div></div></div></div><div class="foot"><span>Fortune Overseas &middot; Product Catalogue 2026</span>
+      <span>info@fortuneoverseas.co.in &middot; WhatsApp +91 72495 91154</span><span class="pn">08</span></div></section><section class="page prod"><div class="head"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/logo.png" class="hlogo"><div class="hbrand">FORTUNE <b>OVERSEAS</b></div>
+      <div class="hcat"><span>04</span>Industrial Grade</div></div><div class="intro"><h2>Industrial Grade</h2><p>Industrial-grade polymers and chemicals for construction, resins, agriculture and manufacturing.</p></div>
+          <div class="grid short"><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/hpmc.jpg"></div>
+      <div class="cb"><h3>HPMC (Hydroxypropyl Methylcellulose)</h3><p>Pharmaceutical grade HPMC used as binder, film former and controlled release agent.</p>
+      <div class="specs"><div><i>HS Code</i>3912.39</div><div><i>MOQ</i>25 kg</div>
+      <div><i>Packing</i>25 kg Bags</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/melamine.jpg"></div>
+      <div class="cb"><h3>Melamine</h3><p>Industrial grade Melamine for resins, laminates and flame retardant applications.</p>
+      <div class="specs"><div><i>HS Code</i>2933.61</div><div><i>MOQ</i>25 kg</div>
+      <div><i>Packing</i>25 kg Bags</div></div></div></div><div class="card"><div class="ph"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/potassium-polyacrylate.jpg"></div>
+      <div class="cb"><h3>Potassium Polyacrylate</h3><p>Super absorbent Potassium Polyacrylate for agriculture, hygiene and industrial use.</p>
+      <div class="specs"><div><i>HS Code</i>3906.90</div><div><i>MOQ</i>25 kg</div>
+      <div><i>Packing</i>25 kg Bags</div></div></div></div></div><div class="foot"><span>Fortune Overseas &middot; Product Catalogue 2026</span>
+      <span>info@fortuneoverseas.co.in &middot; WhatsApp +91 72495 91154</span><span class="pn">09</span></div></section><section class="page back" style="background-image:url('file:///D:/Fortune-overseas/catalog/catalog_build/img/back.jpg')"><div class="cv-shade"></div>
+  <div class="bk-in"><img src="file:///D:/Fortune-overseas/catalog/catalog_build/img/logo.png" class="bk-logo"><div class="cv-brand">FORTUNE <b>OVERSEAS</b></div>
+  <div class="kick">Get in touch</div><h2>Trade enquiries &amp; product sourcing</h2>
+  <p class="bk-lead">Reach our Pune trade desk for domestic orders, import and export quotes or bulk sourcing. Prices are quoted on request based on quantity and destination.</p>
+  <div class="ct">
+    <a href="https://wa.me/917249591154?text=Hello%20Fortune%20Overseas%2C%20I%20would%20like%20a%20quotation%20for%3A"><i>WhatsApp &amp; Trade Desk</i><b>+91 72495 91154</b></a>
+    <a href="mailto:info@fortuneoverseas.co.in"><i>Email</i><b>info@fortuneoverseas.co.in</b></a>
+    <div><i>Office</i><b>Thatwade, Pimpri-Chinchwad, Pune 411033, Maharashtra, India</b></div>
+    <div><i>Port access</i><b>Nhava Sheva (JNPT) &amp; Mumbai Air Cargo</b></div>
+    <div><i>Business hours</i><b>Monday to Saturday, 09:30 AM to 06:30 PM IST</b></div>
+  </div></div>
+  <div class="bk-foot">&copy; 2026 Fortune Overseas. Product images are for representation; specifications may vary by batch and supplier.</div>
+</section></body></html>

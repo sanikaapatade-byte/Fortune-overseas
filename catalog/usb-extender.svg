@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <defs>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2b2e"/><stop offset="1" stop-color="#0d0d0f"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a4a4f"/><stop offset="1" stop-color="#222226"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#18181b"/><stop offset="1" stop-color="#050506"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f5f7"/><stop offset=".45" stop-color="#b9bdc4"/><stop offset="1" stop-color="#7d828b"/>
+    </linearGradient>
+    <linearGradient id="metalTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e6e8ec"/><stop offset="1" stop-color="#a9aeb6"/>
+    </linearGradient>
+    <linearGradient id="cable" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1e56c8"/><stop offset="1" stop-color="#3b7be8"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1000" height="1000" fill="#fff"/>
+
+  <!-- Cat6 cable linking the two units (behind them) -->
+  <path d="M300 340 C 300 120, 660 110, 770 480" fill="none" stroke="#163f99" stroke-width="30" stroke-linecap="round"/>
+  <path d="M300 340 C 300 120, 660 110, 770 480" fill="none" stroke="url(#cable)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M296 320 C 300 140, 630 125, 750 440" fill="none" stroke="#9cc0ff" stroke-width="4" stroke-opacity=".55" stroke-linecap="round"/>
+
+  <!-- shadows -->
+  <ellipse cx="300" cy="700" rx="270" ry="40" fill="url(#shadow)"/>
+  <ellipse cx="700" cy="850" rx="260" ry="40" fill="url(#shadow)"/>
+
+  <!-- ===== TX unit (USB-A male plug) ===== -->
+  <g>
+    <!-- USB plug out of the left side: boot + metal shell -->
+    <polygon points="80,455 120,455 150,435 110,435" fill="#3a3a3e"/>
+    <rect x="80" y="455" width="40" height="110" rx="6" fill="url(#front)"/>
+    <polygon points="20,470 80,470 100,457 40,457" fill="url(#metalTop)"/>
+    <rect x="20" y="470" width="60" height="80" fill="url(#metal)" stroke="#6d727a" stroke-width="2"/>
+    <rect x="26" y="490" width="16" height="12" fill="#4d5159"/>
+    <rect x="26" y="518" width="16" height="12" fill="#4d5159"/>
+
+    <!-- box -->
+    <polygon points="120,360 440,360 510,315 190,315" fill="url(#top)"/>
+    <polygon points="440,360 510,315 510,615 440,660" fill="url(#side)"/>
+    <rect x="120" y="360" width="320" height="300" rx="8" fill="url(#front)"/>
+    <rect x="120" y="360" width="320" height="300" rx="8" fill="none" stroke="#3c3c40" stroke-width="2"/>
+    <!-- TX label on top -->
+    <g transform="translate(315,338) skewX(-57) scale(1,.64)">
+      <rect x="-62" y="-30" width="124" height="60" fill="none" stroke="#d9d9dc" stroke-width="5"/>
+      <text x="0" y="20" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#e4e4e7" text-anchor="middle">TX</text>
+    </g>
+    <!-- RJ45 socket on front -->
+    <rect x="190" y="430" width="180" height="150" rx="6" fill="url(#metal)"/>
+    <rect x="206" y="446" width="148" height="118" rx="3" fill="#0a0a0c"/>
+    <rect x="240" y="446" width="80" height="22" fill="#1d1d21"/>
+    <g fill="#d4a63a">
+      <rect x="236" y="470" width="6" height="26"/><rect x="248" y="470" width="6" height="26"/>
+      <rect x="260" y="470" width="6" height="26"/><rect x="272" y="470" width="6" height="26"/>
+      <rect x="284" y="470" width="6" height="26"/><rect x="296" y="470" width="6" height="26"/>
+      <rect x="308" y="470" width="6" height="26"/><rect x="320" y="470" width="6" height="26"/>
+    </g>
+    <rect x="262" y="540" width="36" height="24" fill="#2a2a2e"/>
+    <!-- gloss -->
+    <path d="M130 372 L430 372 L430 392 Q280 404 130 392 Z" fill="#fff" fill-opacity=".07"/>
+  </g>
+
+  <!-- ===== RX unit (USB-A female port) ===== -->
+  <g>
+    <polygon points="520,510 840,510 910,465 590,465" fill="url(#top)"/>
+    <polygon points="840,510 910,465 910,765 840,810" fill="url(#side)"/>
+    <rect x="520" y="510" width="320" height="300" rx="8" fill="url(#front)"/>
+    <rect x="520" y="510" width="320" height="300" rx="8" fill="none" stroke="#3c3c40" stroke-width="2"/>
+    <g transform="translate(715,488) skewX(-57) scale(1,.64)">
+      <rect x="-62" y="-30" width="124" height="60" fill="none" stroke="#d9d9dc" stroke-width="5"/>
+      <text x="0" y="20" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#e4e4e7" text-anchor="middle">RX</text>
+    </g>
+    <!-- USB-A female socket -->
+    <rect x="580" y="600" width="200" height="110" rx="6" fill="url(#metal)"/>
+    <rect x="596" y="616" width="168" height="78" rx="3" fill="#08080a"/>
+    <rect x="612" y="630" width="136" height="26" rx="2" fill="#1e56c8"/>
+    <g fill="#d4a63a">
+      <rect x="626" y="656" width="18" height="6"/><rect x="658" y="656" width="18" height="6"/>
+      <rect x="690" y="656" width="18" height="6"/><rect x="722" y="656" width="18" height="6"/>
+    </g>
+    <!-- USB trident mark -->
+    <g transform="translate(680,760)" stroke="#cfd2d8" stroke-width="5" fill="none" stroke-linecap="round">
+      <line x1="-42" y1="0" x2="42" y2="0"/>
+      <polygon points="42,-9 58,0 42,9" fill="#cfd2d8" stroke="none"/>
+      <circle cx="-48" cy="0" r="8" fill="#cfd2d8" stroke="none"/>
+      <path d="M-18 0 L-4 -20 L14 -20"/><circle cx="18" cy="-20" r="6" fill="#cfd2d8" stroke="none"/>
+      <path d="M-4 0 L10 18 L26 18"/><rect x="24" y="12" width="12" height="12" fill="#cfd2d8" stroke="none"/>
+    </g>
+    <path d="M530 522 L830 522 L830 542 Q680 554 530 542 Z" fill="#fff" fill-opacity=".07"/>
+  </g>
+</svg>

@@ -9,7 +9,13 @@ WORK = Path(__file__).parent / "catalog_build"
 IMG_DIR = WORK / "img"
 IMG_DIR.mkdir(parents=True, exist_ok=True)
 
-src = (ROOT / "src/data/catalog.ts").read_text(encoding="utf-8")
+HERE = Path(__file__).parent
+# Product list: optional 3rd argument (e.g. catalog/products_31.ts), otherwise the website's catalog.ts
+DATA = Path(sys.argv[3]) if len(sys.argv) > 3 else ROOT / "src/data/catalog.ts"
+# Catalog-only image replacements, keyed by product id (files live next to this script)
+IMAGE_OVERRIDES = {"usb-extender": ROOT / "src/assets/images/hardware/rj45.jpeg"}
+
+src = DATA.read_text(encoding="utf-8")
 block = src[src.index("export const PRODUCTS"):src.index("export function buildWhatsAppUrl")]
 
 def field(obj, name):
@@ -22,7 +28,7 @@ for obj in re.findall(r"\{[^{}]*?id:[^{}]*?\}", block, re.S):
                      ["id", "name", "category", "hsCode", "origin", "moq", "packaging", "description", "image"]})
 
 def prep_image(web_path, key, max_px=900, keep_alpha=False):
-    p = ROOT / urllib.parse.unquote(web_path).lstrip("/")
+    p = IMAGE_OVERRIDES.get(key) or ROOT / urllib.parse.unquote(web_path).lstrip("/")
     im = Image.open(p)
     im.thumbnail((max_px, max_px))
     if keep_alpha:
