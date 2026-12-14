@@ -10,7 +10,6 @@ import {
   buildWhatsAppUrl,
   CAPABILITY_PILLARS,
   COMPANY_INFO,
-  HERO_IMAGE,
   HERO_BG_IMAGE,
   TabId,
   TRADE_METRICS,
@@ -77,57 +76,41 @@ export default function App() {
           />
           <div className="absolute inset-0 bg-white/80" aria-hidden="true" />
           <div className="relative max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
-              <div className="lg:col-span-6 flex flex-col justify-center py-2">
-                <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-slate-600 mb-4">
-                  <span className="text-blue-700 font-semibold">
-                    Domestic &amp; International Trade
-                  </span>
-                  <span aria-hidden="true">·</span>
-                  <span>{COMPANY_INFO.addressLine1}, Pune</span>
-                </div>
-
-                <h1
-                  id="hero-heading"
-                  className="font-display font-extrabold tracking-tight text-slate-900 leading-tight"
-                >
-                  <span className="block whitespace-nowrap" style={{ fontSize: 'clamp(0.95rem, 2.8vw, 3.5rem)' }}>Security Surveillance &amp; Chemical Trading</span>
-                  <span className="block" style={{ fontSize: 'clamp(1.4rem, 3.5vw, 3.5rem)' }}>Domestic and Global Supply</span>
-                </h1>
-
-                <p className="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-[54ch]">
-                  Fortune Overseas supplies Security and Surveillance, Food grade, Industrial grade and Pharmaceutical grade Chemicals across India and to international buyers — backed by reliable sourcing, documentation and logistics.
-                </p>
-
-                <div className="mt-8 flex flex-wrap items-center gap-4">
-                  <button
-                    type="button"
-                    onClick={() => navigateToSection('product')}
-                    className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 focus-visible:ring-offset-2"
-                  >
-                    <span>Explore Products</span>
-                    <ArrowRight className="w-4 h-4" />
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={() => navigateToSection('contact')}
-                    className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-slate-800 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900"
-                  >
-                    <span>Contact Trade Desk</span>
-                  </button>
-                </div>
+            <div className="flex flex-col justify-center py-2">
+              <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-slate-600 mb-4">
+                <span className="text-blue-700 font-semibold">Domestic &amp; International Trade</span>
+                <span aria-hidden="true">·</span>
+                <span>{COMPANY_INFO.addressLine1}, Pune</span>
               </div>
 
-              <div className="lg:col-span-6">
-                <div className="w-full h-64 sm:h-80 lg:h-full min-h-[340px] rounded-xl overflow-hidden border border-slate-200 bg-slate-100">
-                  <ResilientImage
-                    src={HERO_IMAGE.src}
-                    alt={HERO_IMAGE.alt}
-                    fallbackLabel="Fortune Overseas Global Maritime Freight"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
+              <h1
+                id="hero-heading"
+                className="font-display font-extrabold tracking-tight text-slate-900 leading-tight"
+              >
+                <span className="block whitespace-nowrap" style={{ fontSize: 'clamp(0.95rem, 2.8vw, 3.5rem)' }}>Security Surveillance &amp; Chemical Trading</span>
+                <span className="block" style={{ fontSize: 'clamp(1.4rem, 3.5vw, 3.5rem)' }}>Domestic and Global Supply</span>
+              </h1>
+
+              <p className="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-[54ch]">
+                Fortune Overseas supplies Security and Surveillance, Food grade, Industrial grade and Pharmaceutical grade Chemicals across India and to international buyers — backed by reliable sourcing, documentation and logistics.
+              </p>
+
+              <div className="mt-8 flex flex-wrap items-center gap-4">
+                <button
+                  type="button"
+                  onClick={() => navigateToSection('product')}
+                  className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 focus-visible:ring-offset-2"
+                >
+                  <span>Explore Products</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => navigateToSection('contact')}
+                  className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-slate-800 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900"
+                >
+                  <span>Contact Trade Desk</span>
+                </button>
               </div>
             </div>
 
