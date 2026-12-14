@@ -20,7 +20,7 @@ export const COMPANY_INFO = {
   brandName: 'Fortune Overseas',
   tagline: 'Hardware & Chemical Trading — Domestic & Global Supply',
   addressLine1: 'Thatwade, Pimpri-Chinchwad',
-  addressLine2: 'Pune 411033, Maharashtra, India',s
+  addressLine2: 'Pune 411033, Maharashtra, India',
   fullAddress: 'Thatwade, Pimpri-Chinchwad, Pune 411033, Maharashtra, India',
   whatsappDisplay: '+91 7249591154',
   whatsappDigits: '917249591154',
@@ -59,7 +59,7 @@ export const CAPABILITY_PILLARS = [
   {
     number: '01.',
     title: 'Domestic Trading & Supply',
-    detail: 'Pan-India distribution of hardware security products and pharmaceutical-grade vitamins & chemicals directly to dealers, distributors and end-users.',
+    detail: 'We supply Security Hardware, Food Grade, Industrial Grade And Pharmaceutical Grade Chemicals to dealers across India.',
   },
   {
     number: '02.',
