@@ -20,7 +20,7 @@ export const COMPANY_INFO = {
   brandName: 'Fortune Overseas',
   tagline: 'Security Surveillance & Chemical Trading — Domestic & Global Supply',
   addressLine1: 'Thatwade, Pimpri-Chinchwad',
-  addressLine2: 'Pune 411033, Maharashtra, India',
+  addressLine2: 'Pune, Maharashtra, India',
   fullAddress: 'Thatwade, Pimpri-Chinchwad, Pune 411033, Maharashtra, India',
   whatsappDisplay: '+91 7249591154',
   whatsappDigits: '917249591154',

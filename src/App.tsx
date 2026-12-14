@@ -80,15 +80,15 @@ export default function App() {
               <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-slate-600 mb-4">
                 <span className="text-blue-700 font-semibold">Domestic &amp; International Trade</span>
                 <span aria-hidden="true">·</span>
-                <span>{COMPANY_INFO.addressLine1}, Pune</span>
+                <span>{COMPANY_INFO.addressLine2}</span>
               </div>
 
               <h1
                 id="hero-heading"
                 className="font-display font-extrabold tracking-tight text-slate-900 leading-tight"
               >
-                <span className="block whitespace-nowrap" style={{ fontSize: 'clamp(0.95rem, 2.8vw, 3.5rem)' }}>Security Surveillance &amp; Chemical Trading</span>
-                <span className="block" style={{ fontSize: 'clamp(1.4rem, 3.5vw, 3.5rem)' }}>Domestic and Global Supply</span>
+                <span className="block whitespace-nowrap" style={{ fontSize: 'clamp(1.4rem, 3.5vw, 3.5rem)' }}>Security Surveillance &amp; Chemical Trading</span>
+                <span className="block" style={{ fontSize: 'clamp(0.95rem, 2.8vw, 3.5rem)' }}>Domestic and Global Supply</span>
               </h1>
 
               <p className="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-[54ch]">
