@@ -92,7 +92,7 @@ export default function App() {
                   className="font-display font-extrabold tracking-tight text-slate-900 leading-[1.08] [text-wrap:balance]"
                   style={{ fontSize: 'clamp(2.25rem, 4vw, 3.5rem)' }}
                 >
-                  Hardware & Chemical Trading — Domestic & Global Supply
+                  Security Surveillance & Chemical Trading — Domestic and Global Supply
                 </h1>
 
                 <p className="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-[54ch]">
@@ -178,10 +178,10 @@ export default function App() {
                   id="about-heading"
                   className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 [text-wrap:balance]"
                 >
-                  Pune Based Trading Company - Hardware & chemicals 
+                  Pune Based Trading Company -Security Survilience and Chemicals
                 </h2>
                 <p className="mt-4 text-base text-slate-600 leading-relaxed">
-                  Operating from <span className="font-semibold text-slate-900">Pune 411033, Maharashtra, India</span>, Fortune Overseas serves both domestic and international markets. We supply Security Hardware, Food Grade, Industrial Grade And Pharmaceutical Grade Chemicals to dealers across India, while also managing import/export operations for global buyers through Mumbai and JNPT corridors.
+                  Operating from <span className="font-semibold text-slate-900">Pune Maharashtra, India</span>, Fortune Overseas serves both domestic and international markets. We supply Security and Surveillance, Food Grade, Industrial Grade And Pharmaceutical Grade Chemicals to dealers across India, while also managing import/export operations for global buyers.
                 </p>
 
                 <div className="mt-8 divide-y divide-slate-200 border-t border-b border-slate-200">

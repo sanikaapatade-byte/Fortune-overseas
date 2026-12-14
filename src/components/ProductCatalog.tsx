@@ -18,8 +18,8 @@ interface ProductCatalogProps {
 
 const CATEGORIES: { id: Exclude<ProductCategory, 'All'>; label: string; description: string; icon: React.ReactNode; color: string }[] = [
   {
-    id: 'Hardware',
-    label: 'Hardware',
+    id: 'Security & Surveillance',
+    label: 'Security & Surveillance',
     description: 'Security cameras, access control, network equipment and mounting accessories.',
     icon: <Wrench className="w-7 h-7" />,
     color: 'bg-blue-600',
@@ -92,7 +92,6 @@ export function ProductCatalog({ onBuyNow }: ProductCatalogProps) {
         {!selectedCategory && (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {CATEGORIES.map((cat, i) => {
-              const count = PRODUCTS.filter((p) => p.category === cat.id).length;
               return (
                 <button
                   key={cat.id}
@@ -111,7 +110,7 @@ export function ProductCatalog({ onBuyNow }: ProductCatalogProps) {
                     {cat.description}
                   </p>
                   <p className="mt-4 text-xs font-semibold text-blue-700 group-hover:gap-2 flex items-center gap-1 transition-all">
-                    {count} Products
+                    View Products
                     <span className="group-hover:translate-x-1 transition-transform duration-200 inline-block">→</span>
                   </p>
                 </button>

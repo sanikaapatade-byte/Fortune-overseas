@@ -1,6 +1,6 @@
 export type TabId = 'home' | 'about' | 'product' | 'contact';
 
-export type ProductCategory = 'All' | 'Hardware' | 'Vitamin & Pharma' | 'Food Additive' | 'Industrial Grade';
+export type ProductCategory = 'All' | 'Security & Surveillance' | 'Vitamin & Pharma' | 'Food Additive' | 'Industrial Grade';
 
 export interface TradeProduct {
   id: string;
@@ -18,7 +18,7 @@ export interface TradeProduct {
 
 export const COMPANY_INFO = {
   brandName: 'Fortune Overseas',
-  tagline: 'Hardware & Chemical Trading — Domestic & Global Supply',
+  tagline: 'Security Surveillance & Chemical Trading — Domestic & Global Supply',
   addressLine1: 'Thatwade, Pimpri-Chinchwad',
   addressLine2: 'Pune 411033, Maharashtra, India',
   fullAddress: 'Thatwade, Pimpri-Chinchwad, Pune 411033, Maharashtra, India',
@@ -74,11 +74,11 @@ export const CAPABILITY_PILLARS = [
 ] as const;
 
 export const PRODUCTS: TradeProduct[] = [
-  // Hardware
+  // Security & Surveillance
   {
     id: 'power-adapter',
     name: 'All Types Power Adapter',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8504.40',
     origin: 'India',
     moq: '500 Units',
@@ -91,7 +91,7 @@ export const PRODUCTS: TradeProduct[] = [
   {
     id: 'back-box',
     name: 'Back Box',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8538.90',
     origin: 'India',
     moq: '500 Units',
@@ -104,7 +104,7 @@ export const PRODUCTS: TradeProduct[] = [
   {
     id: 'camera-mounting-accessories',
     name: 'Camera Mounting Accessories',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8302.41',
     origin: 'India',
     moq: '200 Units',
@@ -117,7 +117,7 @@ export const PRODUCTS: TradeProduct[] = [
   {
     id: 'camera-mounting-box',
     name: 'Camera Mounting Box',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8302.41',
     origin: 'India',
     moq: '200 Units',
@@ -130,7 +130,7 @@ export const PRODUCTS: TradeProduct[] = [
   {
     id: 'em-locks',
     name: 'EM Locks 600lbs',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8301.40',
     origin: 'India',
     moq: '100 Units',
@@ -143,7 +143,7 @@ export const PRODUCTS: TradeProduct[] = [
   {
     id: 'hdmi',
     name: 'HDMI Cables & Connectors',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8544.42',
     origin: 'India',
     moq: '1000 Units',
@@ -156,7 +156,7 @@ export const PRODUCTS: TradeProduct[] = [
   {
     id: 'lz-bracket',
     name: 'LZ Bracket',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8302.41',
     origin: 'India',
     moq: '500 Units',
@@ -169,7 +169,7 @@ export const PRODUCTS: TradeProduct[] = [
   {
     id: 'network-rack',
     name: 'Network Rack',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8473.30',
     origin: 'India',
     moq: '50 Units',
@@ -182,7 +182,7 @@ export const PRODUCTS: TradeProduct[] = [
   {
     id: 'poe-extenders',
     name: 'POE Extenders',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8517.62',
     origin: 'India',
     moq: '200 Units',
@@ -195,7 +195,7 @@ export const PRODUCTS: TradeProduct[] = [
   {
     id: 'rj45',
     name: 'RJ45 Connectors',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8536.90',
     origin: 'India',
     moq: '5000 Units',
@@ -208,7 +208,7 @@ export const PRODUCTS: TradeProduct[] = [
   {
     id: 'exit-push-button',
     name: 'Stainless Steel Exit Push Button',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8536.50',
     origin: 'India',
     moq: '200 Units',
@@ -221,7 +221,7 @@ export const PRODUCTS: TradeProduct[] = [
   {
     id: 'exit-key-switch',
     name: 'Stainless Steel Exit Key Switch',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8536.50',
     origin: 'India',
     moq: '200 Units',
@@ -234,7 +234,7 @@ export const PRODUCTS: TradeProduct[] = [
   {
     id: 'strle-lock',
     name: 'Strle Lock',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8301.40',
     origin: 'India',
     moq: '100 Units',
@@ -247,7 +247,7 @@ export const PRODUCTS: TradeProduct[] = [
   {
     id: 'u-bracket',
     name: 'U Bracket',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8302.41',
     origin: 'India',
     moq: '500 Units',
@@ -260,7 +260,7 @@ export const PRODUCTS: TradeProduct[] = [
   {
     id: 'wireless-switch',
     name: 'Wireless Switch with Drivers',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8536.50',
     origin: 'India',
     moq: '200 Units',
@@ -273,7 +273,7 @@ export const PRODUCTS: TradeProduct[] = [
   {
     id: 'camera-accessories',
     name: 'Camera Accessories',
-    category: 'Hardware',
+    category: 'Security & Surveillance',
     hsCode: 'HS 8525.80',
     origin: 'India',
     moq: '200 Units',

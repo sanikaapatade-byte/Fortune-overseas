@@ -23,7 +23,7 @@ export function Navbar({ activeTab, onNavigate }: NavbarProps) {
   };
 
   return (
-    <header className="sticky top-0 z-40 bg-slate-900/95 backdrop-blur-sm border-b border-white/10">
+    <header className="sticky top-0 z-40 backdrop-blur-sm border-b border-slate-200" style={{ backgroundColor: '#ffffff' }}>
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
         {/* Zone 1: Single text element Brand Wordmark */}
         <a
@@ -32,7 +32,7 @@ export function Navbar({ activeTab, onNavigate }: NavbarProps) {
             e.preventDefault();
             handleSelect('home');
           }}
-          className="flex items-center gap-2.5 font-display text-lg font-bold tracking-tight text-white whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 rounded"
+          className="flex items-center gap-2.5 font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded"
         >
           <img src="/src/assets/images/logo/fortunelogo.png" alt="Fortune Overseas Logo" className="h-10 w-auto object-contain shrink-0" />
           <span className="relative uppercase tracking-widest text-sm">
@@ -53,16 +53,16 @@ export function Navbar({ activeTab, onNavigate }: NavbarProps) {
                 type="button"
                 onClick={() => handleSelect(item.id)}
                 aria-current={isActive ? 'page' : undefined}
-                className={`relative py-2 text-sm font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 rounded ${
+                className={`relative py-2 text-sm font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded ${
                   isActive
-                    ? 'text-blue-400 font-semibold'
-                    : 'text-slate-300 hover:text-white'
+                    ? 'text-blue-700 font-semibold'
+                    : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
                 {item.label}
                 <span
                   aria-hidden="true"
-                  className={`absolute left-0 right-0 -bottom-[1px] h-0.5 bg-blue-400 transition-opacity duration-150 ${
+                  className={`absolute left-0 right-0 -bottom-[1px] h-0.5 bg-blue-700 transition-opacity duration-150 ${
                     isActive ? 'opacity-100' : 'opacity-0'
                   }`}
                 />
@@ -78,7 +78,7 @@ export function Navbar({ activeTab, onNavigate }: NavbarProps) {
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-expanded={mobileOpen}
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-slate-300 hover:bg-white/10 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
+            className="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-slate-600 hover:bg-slate-100 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600"
           >
             {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -87,7 +87,7 @@ export function Navbar({ activeTab, onNavigate }: NavbarProps) {
 
       {/* Mobile Navigation Drawer */}
       {mobileOpen && (
-        <div className="md:hidden border-t border-white/10 bg-slate-900 px-4 py-3 space-y-1">
+        <div className="md:hidden border-t border-slate-200 px-4 py-3 space-y-1" style={{ backgroundColor: '#ffffff' }}>
           {NAV_ITEMS.map((item) => {
             const isActive = activeTab === item.id;
             return (
@@ -97,8 +97,8 @@ export function Navbar({ activeTab, onNavigate }: NavbarProps) {
                 onClick={() => handleSelect(item.id)}
                 className={`w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium transition-colors cursor-pointer min-h-[44px] ${
                   isActive
-                    ? 'bg-blue-600/20 text-blue-400 font-semibold'
-                    : 'text-slate-300 hover:bg-white/10'
+                    ? 'bg-blue-50 text-blue-700 font-semibold'
+                    : 'text-slate-600 hover:bg-slate-100'
                 }`}
               >
                 {item.label}
