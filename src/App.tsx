@@ -281,7 +281,7 @@ export default function App() {
           </div>
 
           <div className="mt-10 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-500">
-            <p>© 2020 - {new Date().getFullYear()} {COMPANY_INFO.brandName}. All rights reserved.</p>
+            <p>© 2020 {COMPANY_INFO.brandName}. All rights reserved.</p>
             <p>{COMPANY_INFO.addressLine1}, Pune 411033</p>
           </div>
         </div>
