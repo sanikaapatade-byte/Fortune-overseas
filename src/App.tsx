@@ -67,7 +67,7 @@ export default function App() {
         <section
           id="home"
           aria-labelledby="hero-heading"
-          className="relative bg-white pt-10 pb-14 lg:pt-14 lg:pb-16 overflow-hidden"
+          className="relative bg-white pt-10 pb-14 lg:pt-14 lg:pb-16 overflow-x-hidden"
         >
           <div
             className="absolute inset-0 bg-cover bg-center bg-no-repeat"
@@ -87,30 +87,30 @@ export default function App() {
                 id="hero-heading"
                 className="font-display font-extrabold tracking-tight text-slate-900 leading-tight"
               >
-                <span className="block whitespace-nowrap" style={{ fontSize: 'clamp(1.4rem, 3.5vw, 3.5rem)' }}>Security Surveillance &amp; Chemical Trading</span>
-                <span className="block" style={{ fontSize: 'clamp(0.95rem, 2.8vw, 3.5rem)' }}>Domestic and Global Supply</span>
+                <span className="block whitespace-nowrap" style={{ fontSize: 'clamp(0.85rem, 4.5vw, 3.5rem)' }}>Security Surveillance &amp; Chemical Trading</span>
+                <span className="block" style={{ fontSize: 'clamp(0.75rem, 3.5vw, 3rem)' }}>Domestic and Global Supply</span>
               </h1>
 
               <p className="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-[54ch]">
                 Fortune Overseas supplies Security and Surveillance, Food grade, Industrial grade and Pharmaceutical grade Chemicals across India and to international buyers — backed by reliable sourcing, documentation and logistics.
               </p>
 
-              <div className="mt-8 flex flex-wrap items-center gap-4">
+              <div className="mt-8 grid grid-cols-2 gap-3">
                 <button
                   type="button"
                   onClick={() => navigateToSection('product')}
-                  className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 focus-visible:ring-offset-2"
+                  className="inline-flex items-center justify-center gap-2 px-4 py-3 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors duration-150 cursor-pointer min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 focus-visible:ring-offset-2"
                 >
                   <span>Explore Products</span>
-                  <ArrowRight className="w-4 h-4" />
+                  <ArrowRight className="w-4 h-4 shrink-0" />
                 </button>
                 <button
                   type="button"
                   onClick={() => navigateToSection('contact')}
-                  className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 focus-visible:ring-offset-2"
+                  className="inline-flex items-center justify-center gap-2 px-4 py-3 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors duration-150 cursor-pointer min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-700 focus-visible:ring-offset-2"
                 >
                   <span>Contact Trade Desk</span>
-                  <ArrowRight className="w-4 h-4" />
+                  <ArrowRight className="w-4 h-4 shrink-0" />
                 </button>
               </div>
             </div>
@@ -210,7 +210,7 @@ export default function App() {
                 {COMPANY_INFO.brandName}
               </p>
               <p className="mt-2 text-sm text-slate-400 max-w-sm leading-relaxed">
-                Domestic and international trading partner supplying security hardware and pharmaceutical-grade vitamins &amp; chemicals across India and worldwide.
+                Security and Surveillance, Food Grade, Industrial Grade and Pharmaceutical Grade Chemicals — domestic supply &amp; global export.
               </p>
             </div>
 
