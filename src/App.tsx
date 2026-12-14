@@ -90,10 +90,9 @@ export default function App() {
                 <h1
                   id="hero-heading"
                   className="font-display font-extrabold tracking-tight text-slate-900 leading-tight"
-                  style={{ fontSize: 'clamp(1.4rem, 3.5vw, 3.5rem)' }}
                 >
-                  <span className="block">Security Surveillance &amp; Chemical Trading</span>
-                  <span className="block">Domestic &amp; Global Supply</span>
+                  <span className="block whitespace-nowrap" style={{ fontSize: 'clamp(0.95rem, 2.8vw, 3.5rem)' }}>Security Surveillance &amp; Chemical Trading</span>
+                  <span className="block" style={{ fontSize: 'clamp(1.4rem, 3.5vw, 3.5rem)' }}>Domestic and Global Supply</span>
                 </h1>
 
                 <p className="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-[54ch]">
