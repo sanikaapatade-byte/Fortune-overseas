@@ -129,7 +129,6 @@ export function ContactSection({
                     <div className="mt-1 space-y-1">
                       <a href="mailto:info@fortuneoverseas.co.in" className="block text-sm font-medium text-white hover:text-blue-300 transition-colors">info@fortuneoverseas.co.in</a>
                       <a href="mailto:sales@fortuneoverseas.co.in" className="block text-sm font-medium text-white hover:text-blue-300 transition-colors">sales@fortuneoverseas.co.in</a>
-                      <a href="mailto:vipul@fortuneoverseas.co.in" className="block text-sm font-medium text-white hover:text-blue-300 transition-colors">vipul@fortuneoverseas.co.in</a>
                     </div>
                   </div>
                 </div>
