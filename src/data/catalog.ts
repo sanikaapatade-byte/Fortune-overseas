@@ -22,8 +22,8 @@ export const COMPANY_INFO = {
   addressLine1: 'Thatwade, Pimpri-Chinchwad',
   addressLine2: 'Pune, Maharashtra, India',
   fullAddress: 'Thatwade, Pimpri-Chinchwad, Pune 411033, Maharashtra, India',
-  whatsappDisplay: '+91 7249591154',
-  whatsappDigits: '917249591154',
+  whatsappDisplay: '+91 8432112244',
+  whatsappDigits: '918432112244',
   portAccess: 'Nhava Sheva (JNPT) & Mumbai Air Cargo',
   businessHours: 'Monday – Saturday · 09:30 AM – 06:30 PM IST',
 } as const;
